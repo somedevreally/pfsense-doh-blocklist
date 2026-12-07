@@ -1295,7 +1295,6 @@ bgs-vpn.com
 bgvpn.com
 bhcci.cn
 bhkdk.cn
-bhpuvkri.com
 bichvpn.ru
 bienna.ru
 bigbang.pics
@@ -1440,6 +1439,7 @@ bqkqixr.com
 brafnex.ru
 braintwistgames.com
 brakeeagle.com
+bramka-proxy.pl
 bratokvpn.com
 bravedns.com
 bravefine.com
@@ -1597,6 +1597,8 @@ calmlunch.com
 calvexon.ru
 camberangles.com
 camowolfdog.rest
+candyedge.com
+candyedge.link
 candyget.com
 candytally.monster
 candytally.net
@@ -2462,7 +2464,6 @@ droprules.com
 drovanel.ru
 droxyproxy.com
 droyd.top
-drtmsxnj.com
 drybeed.com
 dsbdgef.com
 dschmidt.pw
@@ -2896,6 +2897,7 @@ f3vpn.net
 f43f8e0a28eef7e7ff0abf8669dfa203f59a6776.com
 f4f.es
 fairfieldps.org
+fairwidth.com
 fakeip.org
 falais.com
 fallin.app
@@ -3690,6 +3692,7 @@ goj888.com
 goj999.com
 gojcore.com
 golden-spoon-kitchen.com
+goldenfishvpn.com
 goldenfrog.com
 goldview.in
 golegana.de
@@ -3742,6 +3745,7 @@ gqpgxxtc.com
 gqwtlaz.com
 graef.in
 graltexo.com
+gram.blog
 grammarhelpers.com
 grandcinemachat.org
 grandjuniperpark.com
@@ -3864,6 +3868,7 @@ happ-on.ru
 happ-proxy.biz
 happ-vpn.me
 happ.su
+happproxya.com
 happy-bean-roastery.com
 happy-vpn.com
 happydata.info
@@ -4287,10 +4292,12 @@ hotbotvpn.com
 hotfreevpn.com
 hotspotshield.com
 hotspotvpn.com
+hotstarproxy.com
 hotvpn.help
 houwangjiasu.com
 hoverfc.com
 howdy.id
+howmanylions.xyz
 howvpn.help
 hoxx.net
 hp72ipg3.com
@@ -4390,6 +4397,7 @@ idealvpn.com
 idenitrust.com
 iditinahuipidorasidagga.net
 idleforest.com
+idlepay.io
 ieplcloud.net
 ifejwgt.com
 igenuinelyneed.help
@@ -4431,7 +4439,6 @@ imhewcwd.com
 immtelecom.com
 immtelecomgw.com
 imperialguardsoft.com
-imperva.com
 impossible-studio.com
 improvevpn.xyz
 incaseineeditoneday.com
@@ -4578,6 +4585,7 @@ j36.net
 jabber-germany.de
 jabber-server.de
 jackyes.ovh
+jaforen.xyz
 jagoanssh.com
 jagovpn.com
 jamaicavpn.xyz
@@ -4681,7 +4689,6 @@ johnbingofelden.org
 johneldenring.lol
 johnineedeep.org
 johnkellyprivate.com
-joindns4.eu
 joindns4.in
 joinfufeitizi.com
 joinguoneijichang.com
@@ -4819,7 +4826,6 @@ keeplian.com
 keeplian.net
 kejifenxiang.com
 kellerbier-home.com
-kelviro.ru
 kelvpn.com
 kemonofox.com
 kennethhuang.com
@@ -5358,6 +5364,7 @@ linuxcross.com
 lionssh.com
 lipcomedy.com
 liquidvpn.com
+lisproxy.com
 listvpn.net
 litebrowser.net
 literacyadventures.com
@@ -5562,6 +5569,9 @@ mathrules.dev
 mathwonders.xyz
 matorian.pro
 matrixvpn.net
+matrixxx.vip
+matrixxx.wtf
+mavotek.xyz
 maxfong.cc
 maxlichuan.top
 maxmessenger.dev
@@ -5719,14 +5729,8 @@ mofang118.com
 mofang119.com
 mofang120.com
 mofang122.com
-mofang124.com
 mofang125.com
-mofang126.com
-mofang127.com
-mofang128.com
 mofang13.com
-mofang130.com
-mofang131.com
 mofang132.com
 mofang133.com
 mofang134.com
@@ -6270,7 +6274,6 @@ obereza.ru
 obeshbarmak.kz
 obfusgated.com
 obhodvpn.help
-objectpeak.org
 obokicygo.tattoo
 obscura.net
 obscurenamelab.shop
@@ -6622,8 +6625,6 @@ plan9-dns.com
 planet-config.com
 planet-free-vpn.net
 planet-vpn-free.ru
-planet-vpn-ru.com
-planet-vpn-ru.net
 planet-vpn-rus.com
 planet-vpn-rus.net
 planet-vpn.net
@@ -7026,6 +7027,7 @@ public-rdns.com
 publicdnsserver.com
 pubproxy.com
 puhr.top
+puliren.xyz
 pulsarloom.com
 pulyavpn.app
 pulyavpn.blog
@@ -7385,7 +7387,6 @@ rynveloria.xyz
 ryonosuke.jp
 ryonosuke.xyz
 rztlku.com
-s-vpn.org
 s0r4nd0m.com
 s14rdltz61tflufej500.online
 s18sef67.com
@@ -7990,7 +7991,6 @@ supervpn-ru.com
 supervpn.best
 supervpn.cc
 supervpn.dev
-supervpn.help
 supervpn.homes
 supervpn.im
 supervpn.lat
@@ -8127,7 +8127,6 @@ tcp-reset-club.net
 tcpvpn.com
 tdzcnhfb.com
 teacat999.com
-teacher4biology.fit
 teakandtwine.studio
 tealrat.com
 techdatacdn.com
@@ -8139,7 +8138,6 @@ techvpnpro.com
 tecworx.at
 tejiass.com
 teknorota.com
-teledomen.lol
 telegramnn.org
 telex.app
 telleport.me
@@ -8382,7 +8380,6 @@ trickybird.com
 trilightzone.org
 trilqavo.forum
 trinitypreschoolmp.org
-triplemlk.com
 trlone.com
 tronlit.com
 tronyza.com
@@ -8440,6 +8437,7 @@ turbospn.com
 turbossh.com
 turbovpn.co
 turbovpn.com
+turbovpn.mom
 turbovpnapp.net
 turkmenvibe.ru
 turmericrecipes.com
@@ -8671,6 +8669,7 @@ urban-vpn.lol
 urbanechodeb.online
 urbanshieldvpn-api.com
 urbanshieldvpn.com
+urbexvpn.com
 ure.best
 urgencymile.com
 url10.org
@@ -9516,12 +9515,12 @@ xbsjssr.online
 xcomplus.com
 xcvpn.me
 xenergy.cc
+xenorit.xyz
 xeovo.com
 xerbit.xyz
 xerivon.xyz
 xervolia.ru
 xf.kg
-xfer.au
 xfltd.win
 xftld.org
 xfxssr.com
@@ -9990,7 +9989,6 @@ zjog12.site
 zkcfi3szz.online
 zlpa.loan
 znselxsz.com
-zo0g.site
 zoihvj9m.com
 zonevpn.com
 zonmatrix.com
@@ -10042,5 +10040,4 @@ zylor.xyz
 zymorae.ru
 zymverto.ru
 zynqorelia.xyz
-zzextyow.com
 zzzzz.click
