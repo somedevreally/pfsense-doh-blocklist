@@ -273,6 +273,7 @@ a8op.com
 a9a3ac50c2373ac7ff8f6116e562cb44.top
 aapljs.com
 aarash.pro
+abbottvpn.com
 abcproxy.com
 abcvpn.online
 abkgu39v.com
@@ -747,7 +748,6 @@ areas.fun
 arenaproxy.xyz
 argovpn.com
 ariadnevpn.xyz
-aridia.ru
 arisaka.io
 ark.to
 armouryvpn.xyz
@@ -935,7 +935,6 @@ beamrat.com
 beansandchips.com
 beapasswpn.com
 bearshare.app
-beartunnel.co
 bearvpn.com
 beatquantum.com
 bebasid.com
@@ -1222,6 +1221,7 @@ bestusgame.net
 bestveee.com
 bestvpn.help
 bestvpn.org
+bestvpniraq.com
 bestvpnprovider.info
 bestvpnrating.com
 bestvpnserver.com
@@ -1638,9 +1638,6 @@ cdncatnet.top
 cdncave.top
 cdnchangjinglu.top
 cdnchunqiu.top
-cdncoast.com
-cdncove.com
-cdncrest.org
 cdndotu.top
 cdnexpress.art
 cdnexpress.live
@@ -2389,8 +2386,12 @@ doyoutube.net
 doyouyou.com
 doyunfan.com
 dozapp.xyz
+dp-ca-01.live
+dp-de-01.live
 dp-es-01.live
 dp-hu-01.live
+dp-it-01.live
+dp-pl-01.live
 dp-tr-01.live
 dpivpn.help
 dplrkwze.com
@@ -3161,6 +3162,7 @@ filemahoganyproxy.com
 files-ded.com
 filesdownloader.com
 filterbypass.me
+finalbreaths.xyz
 finalgo.app
 finalgo.dev
 finchvpn.com
@@ -3726,6 +3728,9 @@ gsoubgh.space
 gsoula.life
 gsouyou.space
 gsyvipaff.cc
+gt-ch-01.live
+gt-ch-02.live
+gt-fr-01.live
 gtag.club
 gtfyeca.com
 gtkpw.com
@@ -4318,6 +4323,7 @@ idenitrust.com
 iditinahuipidorasidagga.net
 idleforest.com
 idlepay.io
+ieatwaffles.xyz
 ieplcloud.net
 ifejwgt.com
 igenuinelyneed.help
@@ -4738,7 +4744,6 @@ keeplian.com
 keeplian.net
 kejifenxiang.com
 kellerbier-home.com
-kelviro.ru
 kelvpn.com
 kemonofox.com
 kennethhuang.com
@@ -5165,6 +5170,7 @@ leecurrylawfirm.com
 leekemx.com
 leevpn.help
 leeway.uz
+lefkologicvpn.com
 lefly.cloud
 lefly.co
 leflycloud.com
@@ -5539,6 +5545,7 @@ menavpn1.com
 meowless.club
 mer6y5.com
 merchvault.xyz
+meshoravpn.com
 mesl.cloud
 metacubex.one
 metal-masters.us
@@ -5555,6 +5562,7 @@ mexi.lol
 mexi.rest
 mfho.cc
 mfimail.eu
+mg-kz-01.live
 mgnet.vip
 mgxray.xyz
 mgyfyvyo.com
@@ -5755,6 +5763,7 @@ muteorbit.com
 mutza.de
 muxyuji.ru
 mvipcloud.xyz
+mws-ru-01.live
 mxo4bkqvdityebzvp.xyz
 mxvhiahu.com
 mxvszrpta.com
@@ -5836,6 +5845,7 @@ myturtle.net
 myv2ray.cn
 myvpn.ai
 myvpn.com
+myvpn.homes
 myvpn5.com
 myvpnonline.com
 mywaypro.org
@@ -6164,7 +6174,6 @@ obereza.ru
 obeshbarmak.kz
 obfusgated.com
 obhodvpn.help
-objectpeak.org
 obokicygo.tattoo
 obscura.net
 oceanbrowser.co
@@ -6219,7 +6228,6 @@ onecat02-03lkvnye.top
 onedashvpn.online
 onedns.net
 onelight.cc
-oneproxy.xyz
 onesy.top
 onevpn.com
 onion.cab
@@ -6313,7 +6321,6 @@ ovpn.pw
 ovpnspider.com
 owlproxy.com
 owlvpn.net
-owner-explain.top
 owrqqrpeit5w.online
 oxylabs.io
 oystervpn.com
@@ -7142,6 +7149,7 @@ repocket.co
 repogoogle.com
 repsdemo.online
 resisttake.com
+resolver.arpa
 restaurantgift.us
 restena.lu
 rethinkdns.com
@@ -8359,6 +8367,7 @@ ultimatepro.us
 ultrafastproxy.com
 ultrafastvpn.net
 ultraproxy.biz
+ultraproxy.shop
 ultrasurf.es
 ultrasurf.us
 ultrasurfing.com
@@ -8944,6 +8953,7 @@ vpnme.com
 vpnme.me
 vpnmentor.com
 vpnmir.xyz
+vpnmod.mom
 vpnmonster.mom
 vpnmonster.ru
 vpnmylock.online
@@ -9759,6 +9769,7 @@ zgvnp.site
 zgvnpn.site
 zgvpn.net
 zgvpn.org
+zgvvpn.site
 zhangdong25.cn
 zhazhadao.xyz
 zhengkaiyun.top
