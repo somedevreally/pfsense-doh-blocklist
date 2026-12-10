@@ -113,6 +113,7 @@
 2fastsurfer.eu
 2fastsurfer.us
 2fzyr9m1.com
+2govpn.com
 2khngrcg.com
 2mvplcom.com
 2poigv.xyz
@@ -658,6 +659,7 @@ anonyome.com
 anonypost.com
 anonyproxy.biz
 anonysurf.com
+antenna-mzt.live
 antgain.app
 anti-pkn-vpn.com
 antipodeantarot.com
@@ -1658,8 +1660,8 @@ cdnonecat.top
 cdnonedge.org
 cdnpaopaogou.top
 cdnpaopaoyun.top
+cdnpulse.org
 cdnshandian.top
-cdnsurf.org
 cdntanz.top
 cdnxiaochai.top
 cdnxingxing.top
@@ -2852,6 +2854,7 @@ fantagia.net
 fantasyhollow.com
 faradns.net
 faradns2.net
+farewellkou.click
 farnaughty.com
 farzadprx.ir
 fashionstyleshop.online
@@ -3294,7 +3297,6 @@ freebrowser.org
 freecanadavpn.com
 freecityvpn.com
 freeconnect.link
-freeconnect.lol
 freednet.org
 freedome-vpn.net
 freedomproxy.com
@@ -3522,6 +3524,7 @@ getoutline.org
 getproton.me
 getproxyapp.com
 getproxylist.com
+getproxystudio.com
 getstash.org
 getsurfboard.org
 gettwifi.com
@@ -4658,6 +4661,7 @@ jumpjump.io
 jumpjumpvpn.help
 jumpowl.com
 jumpthewall.net
+jumpvpn.homes
 jumpvpn.mom
 juniorvpn.xyz
 juproxy.com
@@ -4799,6 +4803,7 @@ knowtrailblaze.com
 knvpn.net
 knwzmdqa.com
 kny666.com
+ko-18948-tr.xyz
 koapnd.com
 kokesh.se
 kolavpn.win
@@ -5400,6 +5405,7 @@ lz3nwoz.online
 lzarflbw.com
 m1dv65c8.com
 m21nhiny.com
+m247-br-01.live
 m2bw3p7s.com
 m7x2hdre.com
 m9ynqi6d.com
@@ -5481,7 +5487,6 @@ mathrules.dev
 matorian.pro
 matrixvpn.net
 matrixxx.vip
-matrixxx.wtf
 mavotek.xyz
 maxfong.cc
 maxlichuan.top
@@ -5558,6 +5563,7 @@ metrovpn.io
 metrovpn.mobi
 metrovpn.net
 metrovpn.xyz
+meuproxy.com
 mexi.lol
 mexi.rest
 mfho.cc
@@ -7480,6 +7486,7 @@ shelljacket.us
 shendengjiasu.com
 shflora.com
 shieldvpn.org
+shifter.io
 shiftpebble.com
 shiftvertex.com
 shiftvocal.com
@@ -8004,6 +8011,7 @@ techvpnpro.com
 tecworx.at
 tejiass.com
 teknorota.com
+teledomen.lol
 telex.app
 telleport.me
 tellmar.com
@@ -8071,6 +8079,7 @@ theproxyguide.com
 thesafety.us
 thesaltinfo.net
 theskyapn.com
+thesleepineed.xyz
 thetatoken.org
 thevpncompany.net
 thevpnmethod.com
@@ -8367,7 +8376,6 @@ ultimatepro.us
 ultrafastproxy.com
 ultrafastvpn.net
 ultraproxy.biz
-ultraproxy.shop
 ultrasurf.es
 ultrasurf.us
 ultrasurfing.com
@@ -8477,7 +8485,6 @@ unmoor.com
 unn8j8cy.com
 unp.im
 unrestrict.me
-unrestrict.online
 unrestrictedsurf.com
 unrestricter.com
 unrestrictor.com
@@ -8568,6 +8575,7 @@ v2rayng.cyou
 v2rayng.org
 v2raytan.ru
 v2raytun.com
+v2raytun.me
 v2raytunvpn.app
 v2rayu.org
 v2speedappcreator.space
@@ -9541,6 +9549,7 @@ yaftt.net
 yafzz.net
 yagopick.com
 yahagi.vip
+yakarimabad.online
 yakutvpn.site
 yandexapi.online
 yangfan73.net
