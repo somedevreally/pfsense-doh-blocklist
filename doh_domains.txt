@@ -1635,7 +1635,6 @@ cdnaccelerate.site
 cdnaccelerate.space
 cdnaccelerate.xyz
 cdnbaolixiong.top
-cdnbarrel.org
 cdnbityun.top
 cdnboost.me
 cdnbridge.org
@@ -1644,6 +1643,8 @@ cdncatnet.top
 cdncave.top
 cdnchangjinglu.top
 cdnchunqiu.top
+cdncove.com
+cdncrest.org
 cdndotu.top
 cdnexpress.art
 cdnexpress.live
@@ -2726,6 +2727,7 @@ elvkd0.xyz
 elyxvpn.com
 emban-networks.com
 embedlydesk.com
+emberproxies.com
 emeigt4c.com
 emjay.cn
 emmmmm.me
@@ -3300,6 +3302,7 @@ freebrowser.org
 freecanadavpn.com
 freecityvpn.com
 freeconnect.link
+freeconnect.lol
 freednet.org
 freedome-vpn.net
 freedomproxy.com
@@ -3798,6 +3801,7 @@ haita.link
 haita.org
 haita.us
 hakoda.wtf
+halal-vpn.com
 hallowedhot.com
 halopebble.com
 hamsconfederal.top
@@ -5500,7 +5504,6 @@ mathpoop.com
 mathrules.dev
 matorian.pro
 matrixvpn.net
-matrixxx.vip
 matrixxx.wtf
 mavotek.xyz
 maxfong.cc
@@ -5689,6 +5692,7 @@ mofang19.com
 mofang20.com
 mofang23.com
 mofang28.com
+mofang31.com
 mofang33.com
 mofang43.com
 mofang47.com
@@ -5958,6 +5962,7 @@ nethcloud.top
 netitude.net
 netnow.net
 netnut.io
+netnutproxies.com
 netpioneeres.com
 netprov.xyz
 netq.me
@@ -8082,7 +8087,6 @@ thehoney.net
 thehoneyponger.org
 thejungla.com
 themathoffun.xyz
-themeaningofallmeaningsforallofthemeaningsmeanings.lol
 themebm.com
 thenotionplus.top
 thenuke.org
@@ -8106,6 +8110,7 @@ theproxy2.com
 theproxy2.org
 theproxya.org
 theproxyer.com
+theproxygon.com
 theproxyguide.com
 thesafety.us
 thesaltinfo.net
@@ -8438,6 +8443,7 @@ unblockd.org
 unblocked.africa
 unblocked.asia
 unblocked.biz
+unblocked.buzz
 unblocked.cloud
 unblocked.help
 unblocked.id
