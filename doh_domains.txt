@@ -754,6 +754,7 @@ approachproxy.xyz
 appsdl.org
 appshost.us
 apptopay.xyz
+aproxy.com
 aptvpn.org
 aqpov.xyz
 aqxors6l.com
@@ -2032,6 +2033,7 @@ defyxvpn.com
 dehb.ru
 delgombe.be
 deli-canzone.com
+demonzero.space
 demy.name
 dengefizyo.com
 dengta12.com
@@ -2060,6 +2062,7 @@ dgloong.com
 dgy02.com
 dgywzc.com
 dialertoserver.com
+dibbleway.com
 dicebolsa.com
 dicefan.com
 dichvusocks.net
@@ -2571,7 +2574,6 @@ easyyouxi.com
 easyyouyou.com
 eazy.wtf
 ebjx5am4.com
-ebookdz.com
 ebumna.net
 echooff.xyz
 ecizlqmb.com
@@ -3222,7 +3224,9 @@ freeplanetvpn.com
 freeplanetvpn.net
 freeproxy.ca
 freeproxy.io
+freeproxy.me
 freeproxy.top
+freeproxy.win
 freeproxy.world
 freeproxyaccess.com
 freeproxydb.com
@@ -3842,6 +3846,7 @@ hidecatjiasu.net
 hidecloud.net
 hidefor.xyz
 hidefrom.app
+hidefrom.com
 hidefrom.email
 hideip.co
 hideipvpn.com
@@ -4521,7 +4526,6 @@ juniorvpn.xyz
 juproxy.com
 just4test.xyz
 justahotm3ss.xyz
-justavpn.com
 justcors.com
 justforher.ir
 justmesocks.com
@@ -4956,6 +4960,7 @@ lagomvpn.com
 lagomvpn.help
 lagomvpn.org
 lagomvpn.ru
+lajiaohttp.com
 lakaspi.pro
 landenglinktools.com
 lanfancloud.info
@@ -5086,7 +5091,6 @@ libertyvpn.net
 libertyvpn.org
 libredns.gr
 librevpn.org
-lidvpn.com
 liebaojiasu.net
 liedn.cc
 lifeisa.live
@@ -5167,6 +5171,7 @@ lmweb06.cc
 loadlow.me
 loadteam.com
 locabrowser.com
+localbrowser.com
 localto.net
 localtonet.com
 locaproxy.com
@@ -5267,7 +5272,6 @@ mallocapp.com
 mallocprivacy.com
 malusvpn.net
 mamas-garden-market.com
-mangavpn.com
 mangojiasu.com
 mangshe.org
 maning.pro
@@ -5343,7 +5347,6 @@ mediadataflow.xyz
 mediahint.com
 mediavault.ee
 mediavpn.com
-meganerd.nl
 megaproxy.com
 megaproxylist.net
 mehide.asia
@@ -5546,6 +5549,7 @@ msbabkiesclass.com
 msr177.com
 msudom.com
 mtagprox.com
+mtp-roto.info
 mtpro.xyz
 mtproxy.mom
 mtyrqg.com
@@ -5737,7 +5741,6 @@ nethcloud.top
 netitude.net
 netnow.net
 netnut.io
-netnutproxies.com
 netpioneeres.com
 netprov.xyz
 netq.me
@@ -6292,10 +6295,12 @@ plainproxies.com
 plan9-dns.com
 planet-config.com
 planet-free-vpn.net
+planet-vpn-free.net
 planet-vpn-free.ru
 planet-vpn-rus.com
 planet-vpn-rus.net
 planet-vpn.net
+planet-vpnfree.net
 planetconfig.com
 planetfree-vpn.com
 planetvpn-cdn.xyz
@@ -6306,6 +6311,7 @@ planetvpn.app
 planetvpn.cloud
 planetvpn.club
 planetvpnfree.com
+planetvpnfree.net
 planetvpnru.net
 planvero.ru
 platinumunblocker.com
@@ -6489,6 +6495,7 @@ proxking.com
 proxme.org
 proxora.io
 proxpn.com
+proxsei.com
 proxssl.com
 proxtstar.live
 proxy-123.com
@@ -6502,6 +6509,8 @@ proxy-n-vpn.com
 proxy-pictographic.com
 proxy-seller.com
 proxy-seller.io
+proxy-site.com
+proxy-site.net
 proxy-sosavpn.ru
 proxy-store.com
 proxy-tools.com
@@ -6602,6 +6611,7 @@ proxymist.com
 proxymonster.sale
 proxymtg.com
 proxymtprototg.xyz
+proxymule.com
 proxynet.tech
 proxyorb.com
 proxypal.net
@@ -6643,6 +6653,7 @@ proxytime.net
 proxytitan.com
 proxytrue.xyz
 proxyts.com
+proxyunblocker.net
 proxyvpn.eu
 proxyvpnserver.com
 proxyway.com
@@ -7228,7 +7239,6 @@ shukavpn.pro
 shuttlemath.com
 shuttleproxy.com
 sia.tech
-siderzvpn.xyz
 siftfilter.com
 sigma-vpn.store
 sigmavpn.homes
@@ -7978,6 +7988,7 @@ twekblwn.com
 twhd.online
 twhd.site
 twingate.com
+twinkletip.com
 twoncorgi.su
 txqq.pro
 tylervpn.help
@@ -8025,6 +8036,7 @@ ultimatepro.us
 ultrafastproxy.com
 ultrafastvpn.net
 ultraproxy.biz
+ultraproxy.shop
 ultrasurf.es
 ultrasurf.us
 ultrasurfing.com
@@ -8106,6 +8118,7 @@ unblocksites.online
 unblocksites.org
 unblocksocialmedia.com
 unblockvid.com
+unblockvideos.com
 unblockvpn.com
 unblockway.com
 unblockweb.biz
@@ -8478,6 +8491,7 @@ vpnbebra.info
 vpnbenben.com
 vpnbo.lol
 vpnbook.com
+vpnbook.net
 vpnboost.help
 vpnbrains.com
 vpnbreeze.com
