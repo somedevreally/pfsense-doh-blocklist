@@ -893,6 +893,7 @@ azzico.com
 azzico.pw
 b-dns.se
 b-ii.com
+b-telega.shop
 b234e85045f9249ab7688778608b2742.top
 b2bwhitelabel.com
 b78772063930e9c944132eff50bfa9cec07cf356.com
@@ -1608,6 +1609,7 @@ cdnaccelerate.site
 cdnaccelerate.space
 cdnaccelerate.xyz
 cdnbaolixiong.top
+cdnbarrel.org
 cdnbityun.top
 cdnboost.me
 cdnbridge.org
@@ -1674,10 +1676,10 @@ checkproxy.top
 cheddar-chute.com
 cheesestorecedarhurst.com
 chester.run
+chetko.space
 chevpn.com
 chice.me
 chik-chirikvpn.com
-china-letsvpn.com
 chinacitybit.click
 chinapeopleinfo.com
 chinapolymetallic.com
@@ -2595,6 +2597,7 @@ edgecache.online
 edgecache.xyz
 edgedcircles.com
 edgehub.fyi
+edgespindle.org
 edgevpn.help
 editingvpn.xyz
 editionvpn.xyz
@@ -2644,7 +2647,6 @@ elvkd0.xyz
 elyxvpn.com
 emban-networks.com
 embedlydesk.com
-emberproxies.com
 emeigt4c.com
 emjay.cn
 emmmmm.me
@@ -3681,7 +3683,6 @@ haita.link
 haita.org
 haita.us
 hakoda.wtf
-halal-vpn.com
 hamsconfederal.top
 hanniel.tech
 hanzibridge.com
@@ -4508,6 +4509,7 @@ jsqapp.com
 jsqcn.app
 jsqcn.net
 jsqcn1.com
+jsqsite.com
 jssr.cc
 jtcs888.cn
 ju1xomf8.com
@@ -5311,7 +5313,6 @@ mathrules.dev
 matorian.pro
 matrixvpn.net
 matrixxx.vip
-matrixxx.wtf
 mavotek.xyz
 maxfong.cc
 maxlichuan.top
@@ -5549,7 +5550,6 @@ msbabkiesclass.com
 msr177.com
 msudom.com
 mtagprox.com
-mtp-roto.info
 mtpro.xyz
 mtproxy.mom
 mtyrqg.com
@@ -5969,6 +5969,7 @@ obereza.ru
 obeshbarmak.kz
 obfusgated.com
 obhodvpn.help
+objectpeak.org
 obokicygo.tattoo
 obscura.net
 oceanbrowser.co
@@ -6670,7 +6671,6 @@ prvd.info
 prvd.me
 prvd.shop
 prvd.world
-prxtg.top
 psifa.com
 psiphon.ca
 psiphon3.com
@@ -7712,6 +7712,7 @@ teyyw.com
 tf8jqyca.com
 tfckwhed.com
 tgahv25bk2.site
+tgda.best
 tgvpn.help
 tgwkgnjs.com
 thankvpn.com
@@ -9435,6 +9436,8 @@ zkcfi3szz.online
 zlpa.loan
 znselxsz.com
 zoihvj9m.com
+zone51.online
+zone51.website
 zonevpn.com
 zoog-china-vpn.com
 zoog.info
