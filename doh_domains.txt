@@ -637,7 +637,6 @@ amnezia.org
 amosstudios.com
 amosvpn.com
 amplitude-go.com
-amvpn.help
 amysecure.com
 amytele.co
 amytelecom.info
@@ -704,18 +703,13 @@ aoxjiasu.com
 aoxjsq666.com
 aoxlink.com
 aoxlink.info
-aoxlink.io
 aoxlink.net
 aoxnetwork.com
-aoxnetwork.net
 aoxnetwork.org
 aoxquest.com
 aoxsave.cc
-aoxshare.net
 aoxspeed.cc
 aoxspeed.net
-aoxtech.cc
-aoxvnet.com
 aoxvpn.co
 aoxvpn.com
 aoxvpn.io
@@ -739,7 +733,6 @@ aplusvpn.com
 apolloskeep.com
 aportvpn.com
 app-kuailian.cn
-app-letsvpn.com
 app707.org
 app77.org
 apple-fun.ru
@@ -889,7 +882,6 @@ azzico.com
 azzico.pw
 b-dns.se
 b-ii.com
-b-telega.shop
 b234e85045f9249ab7688778608b2742.top
 b2bwhitelabel.com
 b78772063930e9c944132eff50bfa9cec07cf356.com
@@ -1635,6 +1627,7 @@ cdntanz.top
 cdnxiaochai.top
 cdnxingxing.top
 cdnzhuifengdao.top
+cedarbakes.com
 cedarbranches.com
 censor-check.com
 censortracker.org
@@ -1840,7 +1833,6 @@ continentalvpn.xyz
 cookingvpn.xyz
 cookshowroom.org
 cool-proxy.net
-coolervpn.help
 coproxy.io
 copvpn.com
 coralandcurrent.com
@@ -2641,6 +2633,7 @@ emjay.cn
 emmmmm.me
 emnzda.com
 emuby.com
+en-proxy.com
 enclosr.co
 enclypt.com
 encrypt-panicnitro.me
@@ -3047,7 +3040,6 @@ fengcheyun.club
 fengcheyun.co
 fengcheyun.com
 fern.best
-fernrecatquestionmark.shop
 fernwoodvet.com
 fezgate.ovh
 ffq.la
@@ -3268,7 +3260,6 @@ freloop.com
 french-vpn.com
 fresh-mint-market.com
 friendlysum.com
-frogierecatontop.shop
 frogiesarcade.com
 frogiesarcade.dev
 frogiesarcade.net
@@ -3391,6 +3382,7 @@ getboost.app
 getclashn.org
 getcloak.com
 getdatafrom.top
+getdealsteal.com
 getdnsapi.net
 getexpress-vpn.company
 getflclash.org
@@ -3413,6 +3405,7 @@ getnord.net
 getnord.org
 getoinfo.com
 getoutline.org
+getoutunblock.com
 getproton.me
 getproxylist.com
 getssid.com
@@ -4472,7 +4465,6 @@ joinhaita.com
 joinmassive.com
 joinyongjiumianfeijichang.com
 jooy.cc
-jordansmathwork.org
 jordansmathworkis.life
 josephfamily.org
 joshberg.org
@@ -5331,7 +5323,6 @@ mediadataflow.xyz
 mediahint.com
 mediavault.ee
 mediavpn.com
-megaconnect.click
 megaproxy.com
 megaproxylist.net
 mehide.asia
@@ -5535,6 +5526,7 @@ msudom.com
 mtagprox.com
 mtp-roto.info
 mtpro.xyz
+mtproto.online
 mtproxy.mom
 mtyrqg.com
 muchproxy.com
@@ -5704,7 +5696,6 @@ nebulaholding.com
 nebulaproxy.io
 nectar39.quest
 nekobox.tools
-nekoray.help
 nekoray.org
 nelsonleung.org
 neo-vpn.ink
@@ -5952,6 +5943,7 @@ obereza.ru
 obeshbarmak.kz
 obfusgated.com
 obhodvpn.help
+objectpeak.org
 obokicygo.tattoo
 obscura.net
 oceanbrowser.co
@@ -6278,8 +6270,6 @@ planet-config.com
 planet-free-vpn.net
 planet-vpn-free.net
 planet-vpn-free.ru
-planet-vpn-rus.com
-planet-vpn-rus.net
 planet-vpn.net
 planet-vpnfree.net
 planetconfig.com
@@ -6347,7 +6337,6 @@ poo3m.com
 pork.beer
 pork.icu
 pork.immo
-porkssr.com
 portbj.xyz
 portbuddy.dev
 portionsigh.com
@@ -6477,6 +6466,7 @@ proxora.io
 proxpn.com
 proxsei.com
 proxssl.com
+proxtstar.live
 proxy-123.com
 proxy-bypass.com
 proxy-cheap.com
@@ -7361,6 +7351,7 @@ speedvpn.homes
 speedycdn.fun
 speedycdn.space
 speedycdn.xyz
+speedyth.com
 spicevpn.com
 spide.network
 spider.cloud
@@ -7521,6 +7512,7 @@ superjiasu.com
 superjumpproxy.app
 supermath.site
 supernetobjects.com
+superproxy123.com
 supershell.me
 superunlimited.com
 supervpn-ru.com
@@ -7636,6 +7628,8 @@ talk2m.com
 talked.run
 talkfirst.ru
 talopruoqlzaok.lat
+tamarwood.com
+tannel.cc
 tannel.xyz
 tanz.website
 tanz01-5bqcto3e.top
@@ -7743,6 +7737,7 @@ tianhang.lol
 tianhang.org
 tianhang.shop
 tianhang.site
+tianxingwangluo.com
 tiar.app
 tiarap.org
 tifa.cc
@@ -7822,7 +7817,6 @@ toptip.cc
 topvpn-fr.com
 topvpn.cc
 topvpnguides.com
-tor2web.fi
 tor2web.io
 tor2web.it
 tor2web.ru
@@ -8700,6 +8694,8 @@ vrbl.space
 vrubel.tube
 vsbdgef.com
 vsela.ru
+vseti.cfd
+vseti.lol
 vsphone.com
 vstkp.click
 vtbimdkh.com
@@ -8751,7 +8747,6 @@ wdycenter.com
 wdyserver.com
 we-make.org
 weaang.co
-wealthify.fr
 weariron.com
 wearproxy.com
 weather-doc.com
@@ -8802,7 +8797,6 @@ weiykeji.cn
 wellpoint.com
 weontoplmsbauchi.online
 weproxy.me
-werevpn.help
 westmgreen.com
 wevpn.com
 wevz3b.xyz
