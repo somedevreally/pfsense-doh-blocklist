@@ -248,7 +248,6 @@
 7sucloud03.net
 7vpn.com
 800vpns.com
-815moniquelane.cfd
 81i5s2ct.com
 82e9c19bff95aa1cacf70dda2c7d1a09e3236717.com
 82y9uyip.com
@@ -1845,6 +1844,7 @@ corivex.xyz
 corporationvpn.xyz
 corsproxy.io
 cosmohacker.space
+counttimes.online
 couplesow.com
 coverproxy.com
 covertproxy.com
@@ -2640,7 +2640,6 @@ encryptmy.name
 endente.com
 endis.bar
 endis.org
-endis.rest
 energent.ai
 energys.ir
 enetjc.com
@@ -4996,7 +4995,6 @@ lecturestay.com
 ledns.eu
 leecurrylawfirm.com
 leekemx.com
-leevpn.help
 leeway.uz
 lefkologicvpn.com
 lefly.cloud
@@ -5412,6 +5410,7 @@ mochiser1.com
 mochiss3.xyz
 mockblock.com
 moct.cloud
+moderninspo.icu
 modvix.org
 moeu01.com
 moeu01.top
@@ -5751,6 +5750,7 @@ nexitallysafe.com
 nexotari.hair
 nexproxys.com
 nexravom.hair
+nextlink.shop
 nexusproxy.shop
 nexvora.xyz
 ngdqiwdvfmuh6vih.online
@@ -6278,8 +6278,6 @@ planetconfig.com
 planetfree-vpn.com
 planetvpn-cdn.xyz
 planetvpn-free.net
-planetvpn-rus.com
-planetvpn-rus.net
 planetvpn.app
 planetvpn.cloud
 planetvpn.club
@@ -6625,6 +6623,7 @@ proxytrue.xyz
 proxyts.com
 proxyunblocker.net
 proxyvpn.eu
+proxyvpn.top
 proxyvpnserver.com
 proxyway.com
 proxywindow.com
@@ -6834,6 +6833,7 @@ rapidvpn.cc
 rapidvpn.com
 rateavon.je
 ratecuts.us
+ravoapp.com
 rayneau.fr
 rayobyte.com
 rayvpn.help
@@ -7173,7 +7173,6 @@ shanhuyun.info
 shanyangvpn.com
 shareaha1.com
 sharejav.com
-sharevpn.org
 shark-china.com
 shark-in-chinaz.com
 sharpsatire.com
@@ -8350,6 +8349,7 @@ vitalik.space
 viuapi.com
 vivaspeer.org
 vivid-bison.com
+vividbloomco.com
 vkrysk.space
 vladpro.ru
 vles.space
@@ -8623,8 +8623,6 @@ vpnrcmd.com
 vpnreactor.com
 vpnreactor.net
 vpnrice.com
-vpnru.help
-vpnrussia.help
 vpnrussia.ru
 vpns.best
 vpns.help
@@ -8756,7 +8754,6 @@ weariron.com
 wearproxy.com
 weather-doc.com
 weathercloudapp.com
-web-letsvpn.org
 web-proxy.site
 web3aa.com
 web3aff1.com
@@ -9351,7 +9348,6 @@ zenfario.ru
 zenithgravity.com
 zenkk0cd.info
 zenmate.com
-zenmatevpn.help
 zenovus.space
 zenrows.com
 zenshield.com
