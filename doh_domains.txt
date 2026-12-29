@@ -26,7 +26,6 @@
 123417.xyz
 123adsas.store
 123anonymous.com
-123app.info
 123book.info
 123book.org
 123goproxy.com
@@ -38,6 +37,7 @@
 123proxy.biz
 123proxy.me
 123sumo.net
+123torr.com
 123xhj.com
 12vpn.help
 12vpx.com
@@ -104,7 +104,6 @@
 260cf113f4b2df5946b13fe5d74a4ae3.top
 268222219.xyz
 27ssr.com
-2805hammandrive.shop
 281.info
 283e2b0c6e2ee43a1c6db7121b08468fd9af6432.com
 2a87.com
@@ -728,6 +727,7 @@ apigoogle.eu
 apinodes.net
 apiserv.org
 apivpn.io
+apk-kuailian.com
 aplusvpn.com
 apolloskeep.com
 aportvpn.com
@@ -1261,8 +1261,6 @@ bgvpn.com
 bichvpn.ru
 bienna.ru
 bigbang.pics
-bigdih.shop
-bigdihuptheahh.buzz
 bigma.org
 bigmoney.cc
 bigquerycdn.com
@@ -1344,7 +1342,6 @@ bocaplanet.com
 boccc.co
 boda12306.com
 bodvpn.com
-bog-bot.cfd
 boi9osyg1uwtyafn.com
 boldridges.com
 bolehvpn.net
@@ -1368,6 +1365,7 @@ boostvpn.top
 boowuu.com
 borbgbfx.cc
 borderlessvpn.io
+bore.pub
 boredomarcade.xyz
 borisov.page
 botclassic.com
@@ -1541,7 +1539,6 @@ cantfindme.org
 canvasarts.org
 capybaravpn.app
 carebuzz.io
-careersandjobs.org
 careproxy.com
 carnegle.com
 carpetcouriers.com
@@ -1569,7 +1566,6 @@ cave99.com
 caveaa.com
 cavecn.com
 caytitf.com
-cb.gripe
 ccave.com
 ccavea.com
 ccdns.services
@@ -2005,7 +2001,6 @@ dedvpn.biz
 dedvpn.blog
 dedvpn.net
 dedvpn.xyz
-deep-henchman-excuse.cfd
 deeper.network
 deepstateplatypus.com
 deepwebvpn.net
@@ -2085,6 +2080,7 @@ dns0.eu
 dns4all.eu
 dns4me.net
 dns8.org
+dnsbaru.id
 dnsbycomodo.com
 dnscry.pt
 dnscrypt.ca
@@ -2604,6 +2600,7 @@ eepresearch.org
 efanapi.com
 efanccyun.org
 efcloudvpn.com
+effuz.cn
 eglobaleducation.com
 egorovna.su
 ehbxkjhy.com
@@ -3011,7 +3008,6 @@ fee4alpha.win
 feherb.xyz
 feiba.cyou
 feihouyun.com
-feijicloud.info
 feijijiasu.net
 feijiyunvpn.org
 feilunvpn.com
@@ -3159,6 +3155,7 @@ fortvpn.net
 fotiaoqiang.vip
 fotiaoqiang.xyz
 fouwer.ru
+foxyvpnshop.com
 fproxy.net
 fqmfwhpx.com
 fqoqehwib.com
@@ -3671,7 +3668,6 @@ happ.su
 happproxya.com
 happy-bean-roastery.com
 happy-vpn.com
-happydata.info
 happykuailian.com
 happykuailian.net
 harbor-lane-bistro.com
@@ -5374,7 +5370,6 @@ mihomo-party.org
 mijoregner.de
 mikatos.de
 mikewaddick.com
-mikrotikvpn.help
 miku.hair
 miku.lat
 milanavpn.com
@@ -6617,6 +6612,7 @@ proxyssl.org
 proxystride.com
 proxysupply.com
 proxysurfing.org
+proxytea.com
 proxytime.net
 proxytitan.com
 proxytrue.xyz
@@ -6999,7 +6995,6 @@ safeshellvpn.com
 safesurfer.io
 safetysurf.net
 safeunblock.com
-safevpn.help
 safevpnphone.xyz
 safeweb.name
 safing.io
@@ -7695,7 +7690,6 @@ thefreevpn.com
 thehoney.net
 thehoneyponger.org
 thejungla.com
-themathoffun.xyz
 themebm.com
 thenotionplus.top
 thenuke.org
@@ -8172,7 +8166,6 @@ userproxy.com
 ussecondline.com
 uswebproxy.com
 utopianpal.com
-utube.cc
 utyrqg.com
 uubb.website
 uuuu.loan
@@ -8595,7 +8588,6 @@ vpnonline.com
 vpnool.com
 vpnooo.com
 vpnoverview.com
-vpnpc.help
 vpnpie.org
 vpnplanet-free.ru
 vpnplus.help
@@ -8838,6 +8830,7 @@ wikivpn.org
 wiksa.com
 wildflower-bistro.com
 wilway.christmas
+wilway.today
 wimorala.ru
 windowbook92.com
 windscribe.com
@@ -8897,6 +8890,7 @@ wsbdgef.com
 wssht.to
 wssss.shop
 wtjfiij.com
+wtools.eu
 wtysublink.com
 wuat2.xyz
 wuli009821.net
@@ -8952,7 +8946,6 @@ xhj123.xyz
 xhj1314.com
 xhj777.com
 xhjpro.com
-xholgm.top
 xianmfenglinktools.com
 xianxinhn.xyz
 xianyujsq.com
@@ -9398,7 +9391,6 @@ zivpn.com
 ziyun.cyou
 zjavr.cn
 zjog12.site
-zkcfi3szz.online
 zlpa.loan
 znselxsz.com
 zoihvj9m.com
